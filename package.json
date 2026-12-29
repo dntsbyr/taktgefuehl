@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "test": "node --import ./test/aufloesung.mjs --test test/lernen.test.mjs test/verlauf.test.mjs test/musikordner.test.mjs"
+    "test": "node --import ./test/aufloesung.mjs --test test/lernen.test.mjs test/verlauf.test.mjs test/musikordner.test.mjs test/erkennen.test.mjs"
   },
   "dependencies": {
     "next": "^16.5.3",
